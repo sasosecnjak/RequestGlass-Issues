@@ -1,0 +1,79 @@
+name: Bug report
+description: Something in RequestGlass doesn't work as it should.
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. **Help › Report a Bug…** in RequestGlass fills in most of this form for you.
+
+        **This issue will be public.** Remove tokens, cookies, API keys, private hostnames and IP addresses before you submit. For private details, email support@requestglass.com instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see? Include the exact error message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start Capture
+        2. Turn on Mac Proxy
+        3. …
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Capture and the request table
+        - HTTPS inspection and the certificate
+        - Mac Proxy (system proxy)
+        - Devices on the local network
+        - Breakpoints, Map Local or Block List
+        - Repeat, Edit & Repeat, Advanced Repeat or Compare
+        - Import or export (HAR, cURL)
+        - MCP server for AI agents
+        - Updates
+        - Something else
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: RequestGlass version
+      description: RequestGlass › About RequestGlass, for example `0.1 (2)`.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Filled in by Help › Report a Bug…, or paste the result of Help › Copy Diagnostics. It contains no traffic, hostnames or IP addresses.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Drag the ZIP file from Report a Bug…, screenshots or a screen recording here. Check them for private data first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed tokens, cookies, keys and other private data from this report and its attachments.
+          required: true

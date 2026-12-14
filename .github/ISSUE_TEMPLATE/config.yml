@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email support
+    url: mailto:support@requestglass.com
+    about: For reports that include private details, or if you don't use GitHub.
+  - name: Security problem
+    url: https://github.com/sasosecnjak/RequestGlass-Issues/blob/main/SECURITY.md
+    about: Please report security problems by email, not as a public issue.
+  - name: Documentation
+    url: https://requestglass.com/docs/
+    about: Setup, HTTPS inspection, devices, rules and troubleshooting.
